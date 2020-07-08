@@ -22,7 +22,7 @@ Menyiapkan form untuk melakukan Register dan Login dan membuat controller dengan
 ![image](https://user-images.githubusercontent.com/62322596/86958459-6905fd00-c186-11ea-9549-a0ede33ce329.png)
 
 ### Menambahkan kode berikut di dalam class Validation.
-(Validasi berfungsi untuk menambahkan error message sehinga kesalahan dapat dipahami oleh user).
+(Validasi berfungsi untuk menambahkan error message sehingga kesalahan dapat dipahami oleh user).
 ![image](https://user-images.githubusercontent.com/62322596/86958713-cac66700-c186-11ea-90ac-3bb0cf48a746.png)
 
 ### Keempat membuat model dan entity(user) yang berfungsi untuk melakukan penyimpanan ke database.
@@ -34,11 +34,11 @@ Menyiapkan form untuk melakukan Register dan Login dan membuat controller dengan
 ### Gambar Form Login setelah di buat menggunakan Codeigniter 4.
 ![image](https://user-images.githubusercontent.com/62322596/86959950-ffd3b900-c188-11ea-89fb-6859ec039b68.png)
 
-### Jika sername dan password benar maka akan diarah kan ke halamah home.
+### Jika uername dan password benar maka akan diarahkan ke halaman home.
 ![image](https://user-images.githubusercontent.com/62322596/86960163-53460700-c189-11ea-81e2-8a4db79c1bb7.png)
 ![image](https://user-images.githubusercontent.com/62322596/86960201-60fb8c80-c189-11ea-8dcb-9185676baa47.png)
 
-### Jika username atau password salah maka akan tetap berada di halaman login dan akan muncul warning(peringatan).
+### Jika username atau password salah maka akan tetap berada di halaman login dan akan muncul peringatan(warning).
 ![image](https://user-images.githubusercontent.com/62322596/86960376-a28c3780-c189-11ea-8b48-b0bedb857d72.png)
 ![image](https://user-images.githubusercontent.com/62322596/86960463-be8fd900-c189-11ea-84e2-5f5e487721ab.png)
 
