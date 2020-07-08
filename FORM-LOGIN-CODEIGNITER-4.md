@@ -25,7 +25,8 @@ Menyiapkan form untuk melakukan Register dan Login dan membuat controller dengan
 (Validasi berfungsi untuk menambahkan error message sehingga kesalahan dapat dipahami oleh user).
 ![image](https://user-images.githubusercontent.com/62322596/86958713-cac66700-c186-11ea-90ac-3bb0cf48a746.png)
 
-### Keempat membuat model dan entity(user) yang berfungsi untuk melakukan penyimpanan ke database.
+### Keempat membuat model dan entity(user).
+(class model dan entity berfungsi untuk melakukan penyimpanan ke database).
 ### Model UserModel.php pada folder app\Models.
 ![image](https://user-images.githubusercontent.com/62322596/86959090-68ba3180-c187-11ea-9f6f-4803f04a139a.png)
 ### User.php pada folder app\Entities.
