@@ -6,7 +6,7 @@ Jika berhasil akan muncul seperti gambar dibawah ini.
 
 ![image](https://user-images.githubusercontent.com/62322596/86955499-e2e7b780-c181-11ea-8ebe-b758c363da81.png)
 
-### Kedua membuat database users di http://localhost/phpmyadmin.
+### Kedua membuat database user di http://localhost/phpmyadmin.
 ![image](https://user-images.githubusercontent.com/62322596/86956942-2511f880-c184-11ea-85ba-17bbdcaf990d.png)
 
 ### Ketiga Membuat Form Register dan Login.
