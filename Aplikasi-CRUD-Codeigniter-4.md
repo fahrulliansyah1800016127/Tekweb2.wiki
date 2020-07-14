@@ -23,7 +23,7 @@ Menambah script peringatan (alert) pada class index pada folder app/views/barang
 ![image](https://user-images.githubusercontent.com/62322596/87460642-5df41680-c637-11ea-84c5-f8807864c346.png)
 
 ### Ketiga bentuk tampilan aplikasi CRUD.
-TampilanForm Login
+Tampilan Form Login
 ![image](https://user-images.githubusercontent.com/62322596/87460907-cd6a0600-c637-11ea-8bf2-5b15d2319521.png)
 Tampilan Data User
 ![image](https://user-images.githubusercontent.com/62322596/87461053-0b672a00-c638-11ea-8a3c-1e4ab6a517b8.png)
