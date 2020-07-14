@@ -15,11 +15,11 @@ Menambahkan class barang pada folder app/Entities/Barang.php
 Menambahkan class barangModel pada folder app/models/BarangModels.php
 ![image](https://user-images.githubusercontent.com/62322596/87459172-3ef48500-c635-11ea-9b60-f8f2e17f2c61.png)
 ### Kedua menambahkan beberapa script pada class yang di buat sebelumnya.
-Menambah script pada class navbar pada folder app/views/navbar.php
+Menambahkan script pada class navbar pada folder app/views/navbar.php
 ![image](https://user-images.githubusercontent.com/62322596/87459487-a6123980-c635-11ea-926e-a8264af436f3.png)
-Menambah script pada class validation pada folder app/config/validation.php
+Menambahkan script pada class validation pada folder app/config/validation.php
 ![image](https://user-images.githubusercontent.com/62322596/87460188-a65f0480-c636-11ea-8557-a46726fad23b.png)
-Menambah script peringatan (alert) pada class index pada folder app/views/barang/index.php
+Menambahkan script peringatan (alert) ketika link Delete di klik pada class index pada folder app/views/barang/index.php
 ![image](https://user-images.githubusercontent.com/62322596/87460642-5df41680-c637-11ea-84c5-f8807864c346.png)
 
 ### Ketiga bentuk tampilan aplikasi CRUD.
