@@ -1,5 +1,7 @@
 ## Membuat Aplikasi CRUD menggunakan Codeigniter 4
 ### Pertama membuka folder form login di aplikasi Visual Studio Code yang sudah dibuat sebelumnya. Menambahkan beberapa class pada form login untuk membuat aplikasi CRUD.
+Membuat Database dengan nama tabel barang
+![image](https://user-images.githubusercontent.com/62322596/87620250-435d9280-c748-11ea-9a68-9c262d32172b.png)
 Menambahkan class create pada folder app/views/barang/create.php
 ![image](https://user-images.githubusercontent.com/62322596/87457950-6ba79d00-c633-11ea-8ea3-5b9a7c0926e2.png)
 Menambahkan class index pada folder app/views/barang/index.php
